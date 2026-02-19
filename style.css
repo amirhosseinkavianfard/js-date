@@ -1,0 +1,36 @@
+body {
+  margin: 0;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: #f0f2f5; /* رنگ پس‌زمینه ملایم */
+  font-family: "Tahoma", sans-serif;
+}
+
+.card {
+  background: white;
+  padding: 2rem 3rem;
+  border-radius: 15px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+  border-top: 5px solid #007bff; /* نوار رنگی بالای کارت */
+  text-align: center;
+  transition: transform 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+}
+
+#display-day {
+  font-size: 2.5rem;
+  color: #333;
+  margin: 0;
+}
+
+.label {
+  color: #777;
+  font-size: 1rem;
+  margin-bottom: 10px;
+  display: block;
+}
